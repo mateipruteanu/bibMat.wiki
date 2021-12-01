@@ -19,6 +19,8 @@
      `citire1, c1`
   7. Citirea si afisarea a doua matrice din fisier/tastatura fara prelucrare: 
      `citire2, c2`
+  8. Obtinerea transpusei unei matrici:
+     `transpusa, t`
 - ### Cu vectori:
   1. Suma elementelor dintr-un vector: 
      `plus, adunare, +`
